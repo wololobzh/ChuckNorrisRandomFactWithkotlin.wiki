@@ -6,9 +6,12 @@
 
 ## Les balises
 
+
+***
+
+
 ## Exemple simple
 
-'''
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="fr.acos.chucknorrisrandomfactwithkotlin">
@@ -32,7 +35,6 @@
     </application>
 
 </manifest>
-'''
 
 Ce manifeste contient :
 - Le package de l'application (fr.acos.chucknorrisrandomfactwithkotlin) est défini dans l'attribut package de la balise manifeste.

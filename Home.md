@@ -1,6 +1,6 @@
 # Présentation
 
-Profitons de ce projet pour revoir les diverses balises proposées dans AndroidManifest.xml
+Profitons de ce projet pour revoir les diverses balises utilisables dans AndroidManifest.xml
 
 # Android Manifeste
 

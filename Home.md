@@ -1,5 +1,7 @@
 # Présentation
 
+Profitons de ce projet pour revoir les diverses balises proposées dans AndroidManifest.xml
+
 # Android Manifeste
 
 ## Présentation

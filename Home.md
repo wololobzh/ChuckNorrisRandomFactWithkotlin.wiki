@@ -30,27 +30,15 @@ Profitons de ce projet pour revoir les diverses balises proposées dans AndroidM
 ***
 \<permission\>	Déclare une autorisation de sécurité qui peut être utilisée pour limiter l'accès à des composants ou fonctionnalités spécifiques.
 ***
-\<provider\>	Déclare un ContentProvider.
+\<provider\>	Déclare un ContentProvider (Diffuseur de contenu).
 ***
-\<receiver\>	Declares a broadcast receiver component.
+\<receiver\>	Declare un BoradcastReceiver (Récepteur d’événements).
 ***
-\<service\>	Declares a service component.
+\<service\>	Déclare un service.
 ***
-\<supports-gl-texture\>	Declares a single GL texture compression format that the app supports.
+\<supports-screens\>	Déclare les tailles d'écran prises en charge par l'application
 ***
-\<supports-screens\>	Declares the screen sizes your app supports and enables screen compatibility mode for screens larger than what your app supports.
-***
-\<uses-configuration\>	Indicates specific input features the application requires.
-***
-\<uses-feature\>	Declares a single hardware or software feature that is used by the application.
-***
-\<uses-library\>	Specifies a shared library that the application must be linked against.
-***
-\<uses-permission\>	Specifies a system permission that the user must grant in order for the app to operate correctly.
-***
-\<uses-permission-sdk-23\>	Specifies that an app wants a particular permission, but only if the app is installed on a device running Android 6.0 (API level 23) or higher.
-***
-\<uses-sdk\>	Lets you express an application's compatibility with one or more versions of the Android platform, by means of an API level integer.
+\<uses-permission\>	Spécifie une autorisation que l'utilisateur doit accepter pour que l'application fonctionne correctement.
 ***
 
 ## Exemple simple

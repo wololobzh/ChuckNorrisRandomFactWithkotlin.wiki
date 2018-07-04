@@ -12,33 +12,33 @@ Profitons de ce projet pour revoir les diverses balises utilisables dans Android
 ***
 \<action\> : Ajoute une action à un filtre d'intention.
 ***
-\<activity\>	Déclare un composant d'activité.
+\<activity\> : Déclare un composant d'activité.
 ***
-\<activity-alias\>	Déclare un alias pour une activité.
+\<activity-alias\> : Déclare un alias pour une activité.
 ***
-\<application\>	Déclaration de l'application.
+\<application\>	: Déclaration de l'application.
 ***
-\<category\>	Ajoute un nom de catégorie à un filtre d'intention.
+\<category\> : Ajoute un nom de catégorie à un filtre d'intention.
 ***
-\<compatible-screens\>	Spécifie chaque configuration d'écran avec laquelle l'application est compatible.
+\<compatible-screens\> : Spécifie chaque configuration d'écran avec laquelle l'application est compatible.
 ***
-\<data\>	Ajoute un type de données à un filtre d'intention.
+\<data\> : Ajoute un type de données à un filtre d'intention.
 ***
-\<intent-filter\>	Spécifie les types d'intentions auxquelles une activité, un service ou un BroadcastReceiver peut répondre.
+\<intent-filter\> : Spécifie les types d'intentions auxquelles une activité, un service ou un BroadcastReceiver peut répondre.
 ***
-\<manifest\>	Balise racine du fichier AndroidManifest.xml.
+\<manifest\> : Balise racine du fichier AndroidManifest.xml.
 ***
-\<permission\>	Déclare une autorisation de sécurité qui peut être utilisée pour limiter l'accès à des composants ou fonctionnalités spécifiques.
+\<permission\> : Déclare une autorisation de sécurité qui peut être utilisée pour limiter l'accès à des composants ou fonctionnalités spécifiques.
 ***
-\<provider\>	Déclare un ContentProvider (Diffuseur de contenu).
+\<provider\> : Déclare un ContentProvider (Diffuseur de contenu).
 ***
-\<receiver\>	Declare un BoradcastReceiver (Récepteur d’événements).
+\<receiver\> : Declare un BoradcastReceiver (Récepteur d’événements).
 ***
-\<service\>	Déclare un service.
+\<service\> : Déclare un service.
 ***
-\<supports-screens\>	Déclare les tailles d'écran prises en charge par l'application
+\<supports-screens\> : Déclare les tailles d'écran prises en charge par l'application
 ***
-\<uses-permission\>	Spécifie une autorisation que l'utilisateur doit accepter pour que l'application fonctionne correctement.
+\<uses-permission\> : Spécifie une autorisation que l'utilisateur doit accepter pour que l'application fonctionne correctement.
 ***
 
 ## Exemple simple

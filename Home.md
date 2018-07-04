@@ -10,7 +10,7 @@ Profitons de ce projet pour revoir les diverses balises proposées dans AndroidM
 
 
 ***
-\<action\>	Ajoute une action à un filtre d'intention.
+\<action\> : Ajoute une action à un filtre d'intention.
 ***
 \<activity\>	Déclare un composant d'activité.
 ***

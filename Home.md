@@ -22,27 +22,15 @@ Profitons de ce projet pour revoir les diverses balises proposées dans AndroidM
 ***
 \<compatible-screens\>	Spécifie chaque configuration d'écran avec laquelle l'application est compatible.
 ***
-\<data\>	Adds a data specification to an intent filter.
+\<data\>	Ajoute un type de données à un filtre d'intention.
 ***
-\<grant-uri-permission\>	Specifies the subsets of app data that the parent content provider has permission to access.
+\<intent-filter\>	Spécifie les types d'intentions auxquelles une activité, un service ou un BroadcastReceiver peut répondre.
 ***
-\<instrumentation\>	Declares an Instrumentation class that enables you to monitor an application's interaction with the system.
+\<manifest\>	Balise racine du fichier AndroidManifest.xml.
 ***
-\<intent-filter\>	Specifies the types of intents that an activity, service, or broadcast receiver can respond to.
+\<permission\>	Déclare une autorisation de sécurité qui peut être utilisée pour limiter l'accès à des composants ou fonctionnalités spécifiques.
 ***
-\<manifest\>	The root element of the AndroidManifest.xml file.
-***
-\<meta-data\>	A name-value pair for an item of additional, arbitrary data that can be supplied to the parent component.
-***
-\<path-permission\>	Defines the path and required permissions for a specific subset of data within a content provider.
-***
-\<permission\>	Declares a security permission that can be used to limit access to specific components or features of this or other applications.
-***
-\<permission-group\>	Declares a name for a logical grouping of related permissions.
-***
-\<permission-tree\>	Declares the base name for a tree of permissions.
-***
-\<provider\>	Declares a content provider component.
+\<provider\>	Déclare un ContentProvider.
 ***
 \<receiver\>	Declares a broadcast receiver component.
 ***

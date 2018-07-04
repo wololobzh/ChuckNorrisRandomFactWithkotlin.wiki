@@ -8,17 +8,17 @@
 
 
 ***
-\<action\>	Adds an action to an intent filter.
+\<action\>	Ajoute une action à un filtre d'intention.
 ***
-\<activity\>	Declares an activity component.
+\<activity\>	Déclare un composant d'activité.
 ***
-\<activity-alias\>	Declares an alias for an activity.
+\<activity-alias\>	Déclare un alias pour une activité.
 ***
-\<application\>	The declaration of the application.
+\<application\>	Déclaration de l'application.
 ***
-\<category\>	Adds a category name to an intent filter.
+\<category\>	Ajoute un nom de catégorie à un filtre d'intention.
 ***
-\<compatible-screens\>	Specifies each screen configuration with which the application is compatible.
+\<compatible-screens\>	Spécifie chaque configuration d'écran avec laquelle l'application est compatible.
 ***
 \<data\>	Adds a data specification to an intent filter.
 ***

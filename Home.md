@@ -37,7 +37,7 @@
 Ce manifeste contient :
 - Le package de l'application (fr.acos.chucknorrisrandomfactwithkotlin) est défini dans l'attribut package de la balise manifeste.
 
-- L'icône et le nom de l'application sont précisées par les attributs icon et label de la balise application ainsi que le thème utilisé par l'application.
+- L'icône et le nom de l'application sont précisés par les attributs icon et label de la balise application ainsi que le thème utilisé par l'application.
 
 - La description de l'activité principale est défini dans la balise activity :
   - Le nom de la classe qui implémente Activity.

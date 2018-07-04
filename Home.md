@@ -10,57 +10,57 @@
 ***
 \<action\>	Adds an action to an intent filter.
 ***
-<activity>	Declares an activity component.
+\<activity\>	Declares an activity component.
 ***
-<activity-alias>	Declares an alias for an activity.
+\<activity-alias\>	Declares an alias for an activity.
 ***
-<application>	The declaration of the application.
+\<application\>	The declaration of the application.
 ***
-<category>	Adds a category name to an intent filter.
+\<category\>	Adds a category name to an intent filter.
 ***
-<compatible-screens>	Specifies each screen configuration with which the application is compatible.
+\<compatible-screens\>	Specifies each screen configuration with which the application is compatible.
 ***
-<data>	Adds a data specification to an intent filter.
+\<data\>	Adds a data specification to an intent filter.
 ***
-<grant-uri-permission>	Specifies the subsets of app data that the parent content provider has permission to access.
+\<grant-uri-permission\>	Specifies the subsets of app data that the parent content provider has permission to access.
 ***
-<instrumentation>	Declares an Instrumentation class that enables you to monitor an application's interaction with the system.
+\<instrumentation\>	Declares an Instrumentation class that enables you to monitor an application's interaction with the system.
 ***
-<intent-filter>	Specifies the types of intents that an activity, service, or broadcast receiver can respond to.
+\<intent-filter\>	Specifies the types of intents that an activity, service, or broadcast receiver can respond to.
 ***
-<manifest>	The root element of the AndroidManifest.xml file.
+\<manifest\>	The root element of the AndroidManifest.xml file.
 ***
-<meta-data>	A name-value pair for an item of additional, arbitrary data that can be supplied to the parent component.
+\<meta-data\>	A name-value pair for an item of additional, arbitrary data that can be supplied to the parent component.
 ***
-<path-permission>	Defines the path and required permissions for a specific subset of data within a content provider.
+\<path-permission\>	Defines the path and required permissions for a specific subset of data within a content provider.
 ***
-<permission>	Declares a security permission that can be used to limit access to specific components or features of this or other applications.
+\<permission\>	Declares a security permission that can be used to limit access to specific components or features of this or other applications.
 ***
-<permission-group>	Declares a name for a logical grouping of related permissions.
+\<permission-group\>	Declares a name for a logical grouping of related permissions.
 ***
-<permission-tree>	Declares the base name for a tree of permissions.
+\<permission-tree\>	Declares the base name for a tree of permissions.
 ***
-<provider>	Declares a content provider component.
+\<provider\>	Declares a content provider component.
 ***
-<receiver>	Declares a broadcast receiver component.
+\<receiver\>	Declares a broadcast receiver component.
 ***
-<service>	Declares a service component.
+\<service\>	Declares a service component.
 ***
-<supports-gl-texture>	Declares a single GL texture compression format that the app supports.
+\<supports-gl-texture\>	Declares a single GL texture compression format that the app supports.
 ***
-<supports-screens>	Declares the screen sizes your app supports and enables screen compatibility mode for screens larger than what your app supports.
+\<supports-screens\>	Declares the screen sizes your app supports and enables screen compatibility mode for screens larger than what your app supports.
 ***
-<uses-configuration>	Indicates specific input features the application requires.
+\<uses-configuration\>	Indicates specific input features the application requires.
 ***
-<uses-feature>	Declares a single hardware or software feature that is used by the application.
+\<uses-feature\>	Declares a single hardware or software feature that is used by the application.
 ***
-<uses-library>	Specifies a shared library that the application must be linked against.
+\<uses-library\>	Specifies a shared library that the application must be linked against.
 ***
-<uses-permission>	Specifies a system permission that the user must grant in order for the app to operate correctly.
+\<uses-permission\>	Specifies a system permission that the user must grant in order for the app to operate correctly.
 ***
-<uses-permission-sdk-23>	Specifies that an app wants a particular permission, but only if the app is installed on a device running Android 6.0 (API level 23) or higher.
+\<uses-permission-sdk-23\>	Specifies that an app wants a particular permission, but only if the app is installed on a device running Android 6.0 (API level 23) or higher.
 ***
-<uses-sdk>	Lets you express an application's compatibility with one or more versions of the Android platform, by means of an API level integer.
+\<uses-sdk\>	Lets you express an application's compatibility with one or more versions of the Android platform, by means of an API level integer.
 ***
 
 ## Exemple simple

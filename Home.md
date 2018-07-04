@@ -8,7 +8,7 @@
 
 
 ***
-<action>	Adds an action to an intent filter.
+\<action\>	Adds an action to an intent filter.
 ***
 <activity>	Declares an activity component.
 ***
